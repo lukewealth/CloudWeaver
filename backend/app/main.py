@@ -8,6 +8,8 @@ from app.core.config import settings
 from app.agents.orchestrator import AgentOrchestrator
 from app.infrastructure.database import init_db
 
+import utils.transport
+import utils.session
 orchestrator: AgentOrchestrator = None
 
 @asynccontextmanager
